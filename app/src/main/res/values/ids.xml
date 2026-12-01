@@ -1,0 +1,12 @@
+<ressources>
+
+  <item name="nav_start" type="id" />
+  <item name="nav_about" type="id" />
+  <item name="nav_clpr_items" type="id" />
+  <item name="nav_clpr_sets" type="id" />
+  <item name="nav_details" type="id" />
+  <item name="nav_karte" type="id" />
+  <item name="nav_stats" type="id" />
+  <item name="nav_login" type="id" />
+  
+</ressources>

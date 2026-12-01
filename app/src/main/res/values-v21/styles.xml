@@ -1,0 +1,12 @@
+<resources>
+
+  <style name="Theme.ClipperDBx.NoActionBar" parent="Theme.ClipperDBx">
+    <item name="windowActionBar">false</item>
+    <item name="windowNoTitle">true</item>
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    <item name="android:windowTranslucentStatus">false</item>
+    <item name="android:statusBarColor">@color/transparent</item>
+    <item name="android:windowContentTransitions">true</item>
+  </style>
+
+</resources>

@@ -1,0 +1,137 @@
+<resources>
+
+  <string name="app_name">ClipperDB</string>
+  <string name="app_version">1.3.0.2</string>
+
+  <string name="activity_splash">Splash</string>
+  <string name="activity_main">Main</string>
+  <string name="activity_debug">Debug</string>
+  <string name="activity_settings">Settings</string>
+    
+  <string name="permission_rationale">Permissions are needed to demonstrate access.</string>
+  <string name="ok">ok</string>
+  <string name="permission_available">Rechte wurde gewährt.</string>
+  <string name="permissions_not_granted">Rechte wurden verweigert!</string>
+    
+  <string name="action_cancel">ABBRECHEN</string>
+  <string name="action_back">ZURÜCK</string>
+  <string name="action_suche">SUCHE</string>
+  <string name="action_settings">EiNSTELLUNGEN</string>
+  
+  <string name="str_prozent">0%</string>
+  <string name="str_load">LADE DATEN...</string>
+  <string name="str_login">LOGiN</string>
+    
+  <string name="open">Open drawer</string>
+  <string name="close">Close drawer</string>
+
+  <string name="user_name">patri.ck</string>
+  <string name="user_mail">paat2ick@gmail.com</string>
+  
+  <string name="user_logged_in">Eingeloggt als:</string>
+  <string name="not_logged_in">Nicht Eingeloggt!</string>
+    
+  <string name="hint_user">USERNAME</string>
+  <string name="hint_pass">PASSWORT</string>
+
+  <string name="content_desc">contentDescription</string>
+  <string name="clipper_sets_transition">clipper_sets_transition</string>
+
+
+  <string name="nav_title_clpr">CLiPPERDB</string>
+  <string name="nav_title_app">APPMENUE</string>
+    
+  <string name="nav_start">Startseite</string>
+  <string name="nav_stats">Statistik</string>
+  <string name="nav_karte">KioskKarte</string>
+  <string name="nav_details">Details</string>
+  <string name="nav_about">About</string>
+  <string name="nav_items">Einzelne</string>
+  <string name="nav_sets">Sets</string>
+  <string name="nav_settings">Einstellungen</string>
+  <string name="nav_exit">App Beenden</string>
+  <string name="nav_info">Geräteinformationen</string>
+
+  <string name="fab_login">USR:LOGiN</string>
+  <string name="fab_refresh">RE:FRESH</string>
+
+  <string name="about">About</string>
+  <string name="about_body"><![CDATA[
+	<br />
+    <b>clipperdb</b><br />
+    version %s<br /><br />
+    Developed by <b><a href="http://facebook.com/de.pfaff">patr.ck</a></b>
+	<br />
+	  ]]></string>
+
+  <string name="subtitle">SEiTENTiTEL</string>
+
+  <string name="pref_screen_title">EiNSTELLUNGEN</string>
+	    
+  <string name="pref_summary_theme">App Theme auswählen</string>
+  
+  <string name="url_privacy_policy">http://pfaucms.bplaced.net/app/privacy_police.php</string>
+  <string name="url_terms">http://pfaucms.bplaced.net/app/terms_of_service.php</string>
+  <string name="url_faq">http://pfaucms.bplaced.net/app/faq.php</string>
+    
+    <string name="pref_header_general">Allgemein</string>
+    <string name="pref_header_notifications">Benachrichtigungen</string>
+    <string name="pref_header_advanced">Erweitert</string>
+    <string name="pref_header_about">Über die App</string>
+
+    <string name="pref_key_auto_update">key_auto_update</string>
+    <string name="pref_title_auto_update">Automatische Updates</string>
+    <string name="pref_summary_auto_update">Lädt Inhalte im Hintergrund automatisch nach</string>
+
+    <string name="pref_key_theme">key_theme</string>
+    <string name="pref_title_theme">Design</string>
+
+    <string name="pref_key_display_name">key_display_name</string>
+    <string name="pref_title_display_name">Anzeigename</string>
+    <string name="pref_summary_display_name">Wird in der App anstelle deines Benutzernamens angezeigt</string>
+
+    <string name="pref_key_notifications_enabled">key_notifications_enabled</string>
+    <string name="pref_title_notifications_enabled">Benachrichtigungen aktivieren</string>
+    <string name="pref_summary_notifications_enabled">Push-Benachrichtigungen ein- oder ausschalten</string>
+
+    <string name="pref_key_notification_sound">key_notification_sound</string>
+    <string name="pref_title_notification_sound">Benachrichtigungston</string>
+
+    <string name="pref_key_sync_interval">key_sync_interval</string>
+    <string name="pref_title_sync_interval">Sync-Intervall (Minuten)</string>
+    <string name="pref_summary_sync_interval">Wie oft im Hintergrund nach neuen Daten gesucht wird</string>
+
+    <string name="pref_key_dev_mode">key_dev_mode</string>
+    <string name="pref_title_dev_mode">Entwicklermodus</string>
+    <string name="pref_summary_dev_mode">Zeigt zusätzliche Debug-Informationen an</string>
+
+    <string name="pref_key_clear_cache">key_clear_cache</string>
+    <string name="pref_title_clear_cache">Cache leeren</string>
+    <string name="pref_summary_clear_cache">Löscht temporäre Dateien, um Speicherplatz freizugeben</string>
+
+    <string name="pref_key_reset_defaults">key_reset_defaults</string>
+    <string name="pref_title_reset_defaults">Auf Standardwerte zurücksetzen</string>
+    <string name="pref_summary_reset_defaults">Setzt alle Einstellungen dieser App zurück</string>
+
+    <string name="pref_key_version">key_version</string>
+    <string name="pref_title_version">App-Version</string>
+    <string name="pref_summary_version_placeholder">wird geladen …</string>
+
+    <string name="pref_key_privacy_policy">key_privacy_policy</string>
+    <string name="pref_title_privacy_policy">Datenschutzerklärung</string>
+
+    <string name="pref_key_terms">key_terms</string>
+    <string name="pref_title_terms">Nutzungsbedingungen</string>
+
+    <string name="pref_key_faq">key_faq</string>
+    <string name="pref_title_faq">Häufige Fragen</string>
+
+    <string name="dialog_clear_cache_title">Cache wirklich leeren?</string>
+    <string name="dialog_clear_cache_message">Zwischengespeicherte Daten werden gelöscht. Dies kann nicht rückgängig gemacht werden.</string>
+    <string name="dialog_reset_title">Einstellungen zurücksetzen?</string>
+    <string name="dialog_reset_message">Alle Einstellungen werden auf die Werkseinstellungen zurückgesetzt.</string>
+    <string name="action_confirm">Ja</string>
+    <string name="toast_cache_cleared">Cache wurde geleert</string>
+    <string name="toast_settings_reset">Einstellungen wurden zurückgesetzt</string>
+
+</resources>
