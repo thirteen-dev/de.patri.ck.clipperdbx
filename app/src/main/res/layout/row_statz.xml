@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:card="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="vertical">
+
+	<com.google.android.material.card.MaterialCardView
+		android:id="@+id/card_items"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="16dp"
+		android:layout_marginEnd="16dp"
+		android:layout_marginBottom="8dp"
+		android:layout_marginTop="8dp"
+		android:foreground="?attr/selectableItemBackground"
+		android:clickable="true"
+		android:focusable="true"
+		card:cardCornerRadius="6dp"
+		card:cardElevation="0dp"
+		card:strokeWidth="1dp"
+		card:strokeColor="@color/card_stroke"
+		card:cardBackgroundColor="@color/weiss"
+		card:cardPreventCornerOverlap="true"
+		card:cardUseCompatPadding="true">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="6dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_gravity="center_horizontal"
+				android:layout_marginTop="18dp"
+				android:text="CLiPPER GESAMT:"
+				android:textAllCaps="true"
+				android:textColor="@color/colorTextSecondary"
+				android:textSize="12sp"
+				android:letterSpacing="0.15"
+				android:textStyle="bold" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="14dp"
+				android:layout_marginBottom="20dp"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:layout_width="22dp"
+					android:layout_height="22dp"
+					android:contentDescription="@null"
+					android:src="@drawable/nav_items" />
+
+				<TextView
+					android:id="@+id/items_own"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:fontFamily="sans-serif-black"
+					android:textColor="@color/pink"
+					android:textSize="26sp"
+					android:textStyle="bold"
+					android:text="128" />
+
+			</LinearLayout>
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="4dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+		</LinearLayout>
+
+	</com.google.android.material.card.MaterialCardView>
+
+	<com.google.android.material.card.MaterialCardView
+		android:id="@+id/card_sets_all"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="16dp"
+		android:layout_marginEnd="16dp"
+		android:layout_marginBottom="8dp"
+		android:layout_marginTop="8dp"
+		card:cardBackgroundColor="@color/weiss"
+		card:cardCornerRadius="8dp"
+		card:cardElevation="6dp"
+		card:cardPreventCornerOverlap="true"
+		card:cardUseCompatPadding="true">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="6dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_gravity="center_horizontal"
+				android:layout_marginTop="18dp"
+				android:text="KOLLEKTIONEN:"
+				android:textAllCaps="true"
+				android:textColor="@color/colorTextSecondary"
+				android:textSize="12sp"
+				android:letterSpacing="0.15"
+				android:textStyle="bold" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="14dp"
+				android:layout_marginBottom="20dp"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:layout_width="22dp"
+					android:layout_height="22dp"
+					android:contentDescription="@null"
+					android:src="@drawable/nav_sets" />
+
+				<TextView
+					android:id="@+id/sets_all"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:fontFamily="sans-serif-black"
+					android:textColor="@color/pink"
+					android:textSize="26sp"
+					android:textStyle="bold"
+					android:text="42" />
+
+			</LinearLayout>
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="4dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+		</LinearLayout>
+
+	</com.google.android.material.card.MaterialCardView>
+
+	<com.google.android.material.card.MaterialCardView
+		android:id="@+id/card_sets_own"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="16dp"
+		android:layout_marginEnd="16dp"
+		android:layout_marginBottom="8dp"
+		android:layout_marginTop="8dp"
+		card:cardBackgroundColor="@color/weiss"
+		card:cardCornerRadius="8dp"
+		card:cardElevation="6dp"
+		card:cardPreventCornerOverlap="true"
+		card:cardUseCompatPadding="true">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical">
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="6dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_gravity="center_horizontal"
+				android:layout_marginTop="18dp"
+				android:text="KOMPLETT:"
+				android:textAllCaps="true"
+				android:textColor="@color/colorTextSecondary"
+				android:textSize="12sp"
+				android:letterSpacing="0.15"
+				android:textStyle="bold" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="14dp"
+				android:layout_marginBottom="20dp"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:layout_width="22dp"
+					android:layout_height="22dp"
+					android:contentDescription="@null"
+					android:src="@drawable/ic_stat_own" />
+
+				<TextView
+					android:id="@+id/sets_own"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:fontFamily="sans-serif-black"
+					android:textColor="@color/pink"
+					android:textSize="26sp"
+					android:textStyle="bold"
+					android:text="7" />
+
+			</LinearLayout>
+
+			<android.view.View
+				android:layout_width="match_parent"
+				android:layout_height="4dp"
+				android:background="@drawable/bg_stat_stripe_top" />
+
+		</LinearLayout>
+
+	</com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

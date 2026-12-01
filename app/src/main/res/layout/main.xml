@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:fab="http://schemas.android.com/apk/res-auto"   
+  xmlns:tools="http://schemas.android.com/tools"   
+  android:layout_height="match_parent"
+  android:layout_width="match_parent"
+  android:background="@color/weiss"
+  android:orientation="vertical">  
+
+  <androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:layout_height="match_parent"  
+    android:layout_width="match_parent"    
+    android:animateLayoutChanges="true"      
+    android:orientation="vertical"    
+    android:fitsSystemWindows="true"   
+    android:id="@+id/rootLayout">   
+   
+    <com.google.android.material.appbar.AppBarLayout 
+      android:layout_height="@dimen/app_bar_height"      
+      android:layout_width="match_parent"     
+      android:minHeight="?attr/actionBarSize"
+      android:fitsSystemWindows="true"        
+      android:theme="@style/Theme.ClipperDBx.AppBarOverlay"             
+      android:id="@+id/appBar">            
+  
+      <com.google.android.material.appbar.CollapsingToolbarLayout  
+        android:layout_height="match_parent"             
+        android:layout_width="match_parent"
+        fab:titleEnabled="false"
+        fab:expandedTitleTextAppearance="@style/Theme.ClipperDBx.CollapsingToolbar.Expanded" 
+        fab:layout_scrollFlags="scroll|exitUntilCollapsed"                 
+        fab:collapsedTitleGravity="top|center_horizontal"                
+        fab:expandedTitleGravity="center_horizontal|top"                 
+        fab:statusBarScrim="@color/colorPrimaryDark"                 
+        fab:contentScrim="@drawable/scrim_toolbar"                 
+        android:fitsSystemWindows="true"                 
+        fab:collapsedTitleTextAppearance="@style/Theme.ClipperDBx.CollapsingToolbar.Collapsed"                 
+        fab:scrimAnimationDuration="100"                
+        android:id="@+id/collapsingToolbar">
+        
+        <androidx.appcompat.widget.Toolbar                     
+          android:layout_height="?attr/actionBarSize"                     
+          android:layout_width="match_parent"                     
+          android:background="@drawable/border_bottom"           
+          fab:layout_scrollFlags="scroll|enterAlways" 
+          fab:layout_collapseMode="pin"                     
+          fab:popupTheme="@style/Theme.ClipperDBx.PopupOverlay"                     
+          android:id="@+id/toolbar" />
+          
+        <ImageView                     
+          android:layout_height="wrap_content"                     
+          android:layout_width="match_parent"                     
+          android:src="@drawable/clipperdb_backdrop_pink"                     
+          android:scaleType="fitXY"                     
+          fab:layout_collapseMode="parallax"                     
+          fab:layout_collapseParallaxMultiplier="0.3"                     
+          android:fitsSystemWindows="true"                     
+          android:id="@+id/backdrop" />
+          
+      </com.google.android.material.appbar.CollapsingToolbarLayout>
+      
+    </com.google.android.material.appbar.AppBarLayout>        
+    
+    <androidx.drawerlayout.widget.DrawerLayout             
+      android:layout_height="match_parent"             
+      android:layout_width="match_parent"             
+      fab:layout_behavior="@string/appbar_scrolling_view_behavior"             
+      tools:openDrawer="start"
+      android:id="@+id/drawer_layout">
+      
+      <androidx.core.widget.NestedScrollView                 
+        android:layout_height="match_parent"                 
+        android:layout_width="match_parent"                 
+        fab:layout_behavior="@string/appbar_scrolling_view_behavior"                 
+        android:fillViewport="true"                 
+        android:id="@+id/nested">
+        
+        <FrameLayout              
+          android:layout_height="match_parent"                     
+          android:layout_width="match_parent"                     
+          android:id="@+id/content_main">
+        </FrameLayout>
+        
+      </androidx.core.widget.NestedScrollView>            
+      
+      <com.google.android.material.navigation.NavigationView                 
+        android:layout_height="match_parent"                
+        android:layout_width="wrap_content"
+        android:background="@color/weiss"
+        fab:itemTextColor="@color/black"     
+        fab:menu="@menu/drawer"                 
+        fab:itemIconTint="@color/colorPrimary"                 
+        android:id="@+id/nav_view"                 
+        android:layout_gravity="start" />
+        
+    </androidx.drawerlayout.widget.DrawerLayout>
+    
+    <com.google.android.material.floatingactionbutton.FloatingActionButton             
+      android:layout_height="wrap_content"             
+      android:layout_width="wrap_content"             
+      fab:layout_behavior="de.patri.ck.clipperdbx.common.behavior.FABScrollBehavior"             
+      android:contentDescription="@string/content_desc"             
+      fab:backgroundTint="@color/colorPrimary"             
+      android:layout_margin="@dimen/fab_margin"             
+      android:transitionName="fab_transition"             
+      fab:srcCompat="@drawable/fab_menu"             
+      fab:fabSize="normal"             
+      android:id="@+id/fab"            
+      android:layout_gravity="bottom|end" />
+      
+    <include layout="@layout/fab_menu" /> 
+    
+  </androidx.coordinatorlayout.widget.CoordinatorLayout>
+  
+</LinearLayout>

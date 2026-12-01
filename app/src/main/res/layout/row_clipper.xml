@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:card_view="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/border_top"
+     android:elevation="4dp"
+     android:orientation="vertical"
+     card_view:cardElevation="4dp"
+     card_view:cardUseCompatPadding="true"
+     card_view:cardCornerRadius="2dp"
+     android:id="@+id/card"
+     card_view:cardPreventCornerOverlap="true">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:background="#ffffff"
+         android:orientation="vertical">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:paddingEnd="4dp"
+             android:background="#232323"
+             android:orientation="horizontal"
+             android:paddingBottom="1dp"
+             android:paddingStart="4dp"
+             android:id="@+id/card_header"
+             android:paddingTop="1dp">
+
+            <TextView
+                 android:layout_height="20dp"
+                 android:layout_width="wrap_content"
+                 android:gravity="start|center_vertical"
+                 android:textSize="13sp"
+                 android:textColor="#ffffff"
+                 android:id="@+id/name"
+                 android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:background="#Ffffff"
+             android:gravity="center"
+             android:padding="1dp"
+             android:id="@+id/linearLayout">
+
+            <ImageView
+                 android:layout_height="@dimen/clipper_img_height"
+                 android:layout_width="match_parent"
+                 android:layout_marginBottom="1dp"
+                 android:scaleType="fitCenter"
+                 android:adjustViewBounds="true"
+                 android:src="@drawable/load"
+                 android:alpha="1.0"
+                 android:layout_marginTop="1dp"
+                 android:transitionName="@string/clipper_sets_transition"
+                 android:id="@+id/image"
+                 android:layout_gravity="center_horizontal|center_vertical" />
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="10dp"
+             android:layout_width="match_parent"
+             android:paddingEnd="4dp"
+             android:background="#232323"
+             android:orientation="horizontal"
+             android:paddingBottom="1dp"
+             android:paddingStart="4dp"
+             android:id="@+id/card_footer"
+             android:paddingTop="1dp">
+
+            <TextView
+                 android:layout_height="match_parent"
+                 android:layout_width="match_parent"
+                 android:gravity="center_vertical|end"
+                 android:textSize="8sp"
+                 android:textColor="#ffffff"
+                 tools:text="00.00.0000"
+                 android:id="@+id/datum"
+                 android:textStyle="normal" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
